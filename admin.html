@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard - Smart Queue</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="login-container">
+    <h1>Admin Dashboard</h1>
+
+    <!-- Add Patient Form -->
+    <div class="form-section">
+      <input type="text" id="nameInput" placeholder="Patient Name">
+      <select id="treatmentSelect">
+        <option value="consultation">Consultation</option>
+        <option value="xray">X-Ray</option>
+        <option value="surgery">Surgery</option>
+      </select>
+      <label><input type="checkbox" id="emergencyInput"> Emergency</label>
+      <button onclick="addPatient()">Add Patient</button>
+    </div>
+  </div>
+
+  <!-- Queue Table -->
+  <div class="table-section">
+    <h2>Queue</h2>
+    <table id="queueTable">
+      <thead>
+        <tr>
+          <th>Ticket ID</th>
+          <th>Name</th>
+          <th>Emergency</th>
+          <th>Predicted Wait</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="queueBody"></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
